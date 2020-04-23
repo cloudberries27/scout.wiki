@@ -1,0 +1,3 @@
+The Main Page consists of user profiles that are currently in our database. Using the Semantic UI, we are able to format our users into a Modal. At the top left there is a button that links to the user's profile page and at the top right there is the log out button which takes you back to the Login page. If any user on the modal is clicked the user will be redirected to that profile. The user is also given the option to send them a connection request so that person can be added to the user's network.  
+
+![GIF of the main page](https://i.imgur.com/VzXVoG7.gif)
